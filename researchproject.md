@@ -5,7 +5,7 @@ title: Research Project
 
 # My Digital Research Project  
 
-<a href="digital research project.hml">Link to Tracery Interactive</a>
+[Link to Tracery Interactive](researchtracery.html)
 
 # Abstract
 
