@@ -17,8 +17,6 @@ In today’s standard, media has shifted from credited authors to anyone with a 
 
 # Works Cited
 
-(add HTML code to do the hanging indentation, as seen below)
-
 <style>
   .works-cited {
     margin-left: 2em;
