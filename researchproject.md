@@ -5,7 +5,7 @@ title: Research Project
 
 # My Final Research Project  
 
-This is an interactive Tracery project.
+<a href="digital research project.hml">Link to Tracery Interactive</a>
 
 # Abstract
 
