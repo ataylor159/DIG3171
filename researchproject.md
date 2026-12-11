@@ -3,7 +3,7 @@ layout: default
 title: Research Project
 ---  
 
-# My Final Research Project  
+# My Digital Research Project  
 
 <a href="digital research project.hml">Link to Tracery Interactive</a>
 
