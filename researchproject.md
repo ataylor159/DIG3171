@@ -28,9 +28,26 @@ In today’s standard, media has shifted from credited authors to anyone with a 
 </style>
 
 <p class="works-cited">
-  Lastname, Firstname. <em>Book Title</em>. Press, 2025.
+  Dharmastutia, Anjarie, et al. “Adolescent Critical Thinking Prior to Social Media Information Sharing.” International Journal of Innovation, Creativity and Change, vol. 13, no. 10, 2020. Semantic Scholar, www.semanticscholar.org/paper/ec5cb9dc625ecb449ae658f7162b0d0bc3c2ce16.
+
 </p>
 
 <p class="works-cited">
-  Doe, Jane. "Journal Article.” <em>Journal Name</em>, vol. 15, no. 2, 2025, pp. 45–67.
+ 
+Hollis, Helena. “Readers’ Experiences of Fiction and Nonfiction Influencing Critical Thinking.” Journal of Librarianship and Information Science, vol. 55, no. 1, Oct. 2021, pp. 18–32, https://doi.org/10.1177/09610006211053040.
 </p>
+
+<p class="works-cited">
+International Telecommunication Union. “Statistics.” Itu.Int, International Telecommunication Union, 15 Oct. 2025, www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-mobile-phone-ownership/.
+</p>
+
+<p class="works-cited">
+Ku, Kelly Y. L., et al. “What Predicts Adolescents’ Critical Thinking About Real-Life News? The Roles of Social Media News Consumption and News Media Literacy.” Thinking Skills and Creativity, vol. 33, no. 100570, Sept. 2019, p. 100570, https://doi.org/10.1016/j.tsc.2019.05.004.
+</p>
+
+<p class="works-cited">
+Tamboer, Sanne L, et al. “Do You Know What Fake News Is? An Exploration of and Intervention to Increase Youth’s Fake News Literacy.” Youth & Society, vol. 56, no. 4, Oct. 2023, https://doi.org/10.1177/0044118x231205930.
+</p>
+
+
+
